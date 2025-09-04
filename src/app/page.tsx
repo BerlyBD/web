@@ -1,103 +1,142 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-gray-50">
+      {/* Navigation Header */}
+      <header className="bg-white shadow-sm border-b">
+        <div className="max-w-7xl mx-auto px-8">
+          <div className="flex justify-between items-center h-16">
+            {/* Logo/Title */}
+            <div className="flex items-center">
+              <h1 className="text-xl font-bold text-gray-800">
+                Analisis Sentimen PLN Mobile
+              </h1>
+            </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            {/* Navigation Links */}
+<nav className="flex space-x-8">
+  <a href="/" className="text-blue-600 font-semibold border-b-2 border-blue-600 pb-1">
+    Dashboard
+  </a>
+  <a href="/explorasi-ulasan" className="text-gray-600 hover:text-gray-800 transition-colors">
+    Eksplorasi Ulasan
+  </a>
+</nav>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </header>
+
+      {/* Main Content */}
+      <div className="max-w-7xl mx-auto p-8">
+        {/* Dashboard Title */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-semibold text-gray-800 mb-4">
+            Dashboard Analisis
+          </h2>
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+            Ringkasan hasil analisis sentimen dari ulasan pengguna aplikasi PLN Mobile. 
+            Dashboard ini menyajikan gambaran umum tentang persepsi publik terhadap aplikasi.
+          </p>
+        </div>
+
+        {/* Total Ulasan */}
+        <div className="text-center mb-12">
+          <h3 className="text-2xl font-semibold text-gray-700 mb-4">
+            Total Ulasan Dianalisis
+          </h3>
+          <div className="text-6xl font-bold text-blue-600">1000</div>
+        </div>
+
+        {/* Sentiment Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12 max-w-2xl mx-auto">
+          {/* Positive Sentiment */}
+          <div className="bg-green-50 rounded-2xl p-8 text-center border-2 border-green-200">
+            <h4 className="text-xl font-semibold text-green-800 mb-4">
+              Sentimen Positif
+            </h4>
+            <div className="text-5xl font-bold text-green-600 mb-2">65.6%</div>
+            <div className="text-lg text-green-700">656 ulasan</div>
+          </div>
+
+          {/* Negative Sentiment */}
+          <div className="bg-red-50 rounded-2xl p-8 text-center border-2 border-red-200">
+            <h4 className="text-xl font-semibold text-red-800 mb-4">
+              Sentimen Negatif
+            </h4>
+            <div className="text-5xl font-bold text-red-600 mb-2">34.4%</div>
+            <div className="text-lg text-red-700">344 ulasan</div>
+          </div>
+        </div>
+
+        {/* Pie Chart Section */}
+        <div className="text-center">
+          <h3 className="text-2xl font-semibold text-gray-800 mb-8">
+            Distribusi Sentimen Keseluruhan
+          </h3>
+          
+          {/* Pie Chart Container */}
+          <div className="relative w-80 h-80 mx-auto mb-6">
+            {/* Pie Chart */}
+            <svg className="w-full h-full" viewBox="0 0 100 100">
+              {/* Positive Segment */}
+              <circle
+                cx="50"
+                cy="50"
+                r="40"
+                fill="transparent"
+                stroke="#10B981"
+                strokeWidth="20"
+                strokeDasharray="251.2"
+                strokeDashoffset={251.2 - (251.2 * 0.656)}
+                transform="rotate(-90 50 50)"
+              />
+              
+              {/* Negative Segment */}
+              <circle
+                cx="50"
+                cy="50"
+                r="40"
+                fill="transparent"
+                stroke="#EF4444"
+                strokeWidth="20"
+                strokeDasharray="251.2"
+                strokeDashoffset={251.2 - (251.2 * 0.344)}
+                transform="rotate(-90 50 50)"
+              />
+              
+              {/* Center Circle */}
+              <circle
+                cx="50"
+                cy="50"
+                r="30"
+                fill="white"
+              />
+            </svg>
+
+            {/* Center Text */}
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+              <div className="text-2xl font-bold text-gray-800">65.6% Positif</div>
+              <div className="text-sm text-gray-600">vs 34.4% Negatif</div>
+            </div>
+          </div>
+
+          {/* Legend */}
+          <div className="flex justify-center space-x-12">
+            <div className="flex items-center">
+              <div className="w-5 h-5 bg-green-500 rounded-full mr-3"></div>
+              <span className="text-lg text-gray-700">Positif (65.6%)</span>
+            </div>
+            <div className="flex items-center">
+              <div className="w-5 h-5 bg-red-500 rounded-full mr-3"></div>
+              <span className="text-lg text-gray-700">Negatif (34.4%)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Footer Note */}
+      <div className="text-center text-gray-500 text-lg mt-12 pb-8">
+        <p>Data diperoleh dari ulasan pengguna di platform app store</p>
+      </div>
     </div>
   );
 }

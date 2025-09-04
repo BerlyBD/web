@@ -24,3 +24,142 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+:root {
+  --pln-blue: #0054A6;
+  --pln-light-blue: #E6F0FF;
+  --positive: #28a745;
+  --negative: #dc3545;
+  --neutral: #ffc107;
+}
+
+.sidebar {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  height: fit-content;
+}
+
+.main-content {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.sentiment-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.sentiment-positive {
+  background-color: rgba(40, 167, 69, 0.15);
+  color: var(--positive);
+}
+
+.sentiment-negative {
+  background-color: rgba(220, 53, 69, 0.15);
+  color: var(--negative);
+}
+
+.sentiment-neutral {
+  background-color: rgba(255, 193, 7, 0.15);
+  color: var(--neutral);
+}
+
+.review-card {
+  border-left: 4px solid #dee2e6;
+  transition: all 0.2s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.review-positive {
+  border-left-color: var(--positive);
+}
+
+.review-negative {
+  border-left-color: var(--negative);
+}
+
+.review-neutral {
+  border-left-color: var(--neutral);
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box .form-control {
+  padding-left: 40px;
+}
+
+.search-box i {
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  color: #6c757d;
+}
+
+.filter-label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #495057;
+}
+
+.stats-card {
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.stats-positive {
+  background-color: rgba(40, 167, 69, 0.1);
+  border: 1px solid rgba(40, 167, 69, 0.2);
+}
+
+.stats-negative {
+  background-color: rgba(220, 53, 69, 0.1);
+  border: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+.stats-neutral {
+  background-color: rgba(255, 193, 7, 0.1);
+  border: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+.stats-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 5px 0;
+}
+
+.stats-positive .stats-number {
+  color: var(--positive);
+}
+
+.stats-negative .stats-number {
+  color: var(--negative);
+}
+
+.stats-neutral .stats-number {
+  color: var(--neutral);
+}
+
+.nav-tabs .nav-link.active {
+  font-weight: 600;
+  border-bottom: 3px solid var(--pln-blue);
+}
